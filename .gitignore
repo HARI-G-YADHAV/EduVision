@@ -1,0 +1,52 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Model weights (large, downloaded or regenerated locally) ----
+# Vosk is fetched automatically on first run by app.py
+models/
+# Fine-tuned T5, produced by notebooks/train_summarizer.ipynb
+my_summarizer/
+
+# ---- Runtime artifacts ----
+temp_audio/*
+!temp_audio/.gitkeep
+downloads/*
+!downloads/.gitkeep
+concept_map.html
+*.wav
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ---- Logs ----
+*.log
+
+# ---- IDE / editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
